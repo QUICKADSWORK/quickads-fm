@@ -16,7 +16,7 @@ const BrowserNotSupported = ({
           Browser not supported
         </Dialog.Title>
         <Dialog.Description className="mb-5 mt-2.5 text-[15px] leading-normal text-mauve11">
-          Please open <b>openai.fm</b> directly in a modern browser to enjoy the
+          Please open <b>QuickAds.fm</b> directly in a modern browser to enjoy the
           full audio experience.
         </Dialog.Description>
       </Dialog.Content>

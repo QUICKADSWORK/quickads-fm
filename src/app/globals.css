@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ececec;
-  --foreground: #222;
-  --primary: #ff4a00;
+  --background: #F5F7FA;
+  --foreground: #1A2238;
+  --primary: #FFC700;
   --page-max-width: 1300px;
 }
 
@@ -42,7 +42,7 @@ body {
   @variant sm {
     background-image: linear-gradient(
       to bottom right,
-      #f8f8f8,
+      #FFFFFF,
       var(--background) 20%
     );
     background-repeat: no-repeat;
