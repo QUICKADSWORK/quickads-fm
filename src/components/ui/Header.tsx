@@ -1,7 +1,6 @@
 import { useAudioClip } from "@/hooks/useAudioClip";
 import { Switcher } from "./Switcher";
 import clsx from "clsx";
-import { External } from "./Icons";
 
 interface HeaderProps {
   devMode: boolean;
@@ -53,23 +52,8 @@ export const Header = ({ devMode, setDevMode }: HeaderProps) => {
 
 const Logo = () => {
   return (
-    <svg
-      width="120"
-      height="24"
-      viewBox="0 0 120 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <text
-        x="0"
-        y="18"
-        fontFamily="JetBrains Mono, monospace"
-        fontSize="16"
-        fontWeight="600"
-        fill="currentColor"
-      >
-        QuickAds.fm
-      </text>
-    </svg>
+    <div className="text-lg font-semibold tracking-tight">
+      QuickAds.fm
+    </div>
   );
 };
